@@ -69,7 +69,7 @@
 
     <h3>2.2 Dane powstające podczas korzystania z Aplikacji</h3>
     <ul>
-      <li><strong>Mapa klinik</strong>: tylko gdy otworzysz mapę i zgodzisz się na lokalizację w telefonie albo wpiszesz miasto lub adres. Do usługi Nominatim (OpenStreetMap Foundation) wysyłamy współrzędne albo wpisany przez Ciebie tekst, a do publicznego serwera Overpass (overpass-api.de, prowadzony przez FOSSGIS e.V., stowarzyszenie z Niemiec) obszar mapy, żeby znaleźć kliniki. Operatorzy tych serwerów widzą adres IP Twojego telefonu. Nie zapisujemy lokalizacji i nie zbieramy jej w tle. Na Androidzie Aplikacja prosi tylko o przybliżoną lokalizację, na iOS system może przekazać dokładną.</li>
+      <li><strong>Mapa klinik</strong>: tylko gdy otworzysz mapę i zgodzisz się na lokalizację w telefonie albo wpiszesz miasto lub adres. Do usługi Nominatim (OpenStreetMap Foundation) wysyłamy współrzędne albo wpisany przez Ciebie tekst, a do publicznego serwera Overpass (overpass.private.coffee, prowadzony przez Private.coffee, stowarzyszenie non-profit z Austrii) okolicę wybranego miejsca z dokładnością do ok. 1 km, żeby znaleźć kliniki. Operatorzy tych serwerów widzą adres IP Twojego telefonu. Nie zapisujemy lokalizacji i nie zbieramy jej w tle. Na Androidzie Aplikacja prosi tylko o przybliżoną lokalizację, na iOS system może przekazać dokładną.</li>
       <li><strong>Wyszukiwanie karmy</strong>: gdy wyszukujesz karmę po kodzie kreskowym lub nazwie, kod albo nazwa trafiają do bazy Open Pet Food Facts. Gdy wklejasz link do sklepu, Aplikacja pobiera tę stronę bezpośrednio ze sklepu. W obu przypadkach nie wysyłamy danych o Tobie ani o pupilu.</li>
       <li><strong>Kalendarz</strong>: jeśli dodasz wizytę do kalendarza telefonu, wydarzenie zapisuje system i Twoja aplikacja kalendarza, a nie my. Na iOS edytor wydarzenia może poprosić o dostęp do kontaktów (pole miejsca); Aplikacja nie odczytuje ani nie wysyła Twoich kontaktów.</li>
       <li><strong>Statystyki użytkowania (tylko za Twoją zgodą)</strong>: Firebase Analytics zapisuje zdarzenia w rodzaju „otwarto funkcję X” razem z identyfikatorem instalacji, modelem urządzenia, wersją systemu i przybliżonym krajem. Google może określić przybliżoną lokalizację (kraj, region) na podstawie adresu IP. Nie wysyłamy treści wpisów, danych pupili ani treści wyszukiwań. Bez Twojej zgody statystyki są wyłączone.</li>
@@ -156,7 +156,7 @@
     <ul>
       <li><strong>Google</strong>: AdMob, logowanie przez Google, Google Play. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Polityka prywatności Google</a>.</li>
       <li><strong>Apple</strong>: logowanie przez Apple, App Store, App Tracking Transparency.</li>
-      <li><strong>OpenStreetMap Foundation</strong> (Nominatim) i <strong>FOSSGIS e.V.</strong> (Overpass): wyszukiwanie miejsc i klinik (współrzędne albo wpisany adres, adres IP).</li>
+      <li><strong>OpenStreetMap Foundation</strong> (Nominatim) i <strong>Private.coffee ‐ Verein zur Förderung von Privatsphäre und digitaler Souveränität</strong>, Graz, Austria (Overpass): wyszukiwanie miejsc i klinik (współrzędne albo wpisany adres, przy Overpass okolica z dokładnością do ok. 1 km; adres IP).</li>
       <li><strong>Open Pet Food Facts</strong>: baza karm (tylko kod kreskowy lub nazwa produktu).</li>
       <li><strong>Osoby, którym udostępnisz albo przekażesz pupila</strong> (sekcja 6).</li>
       <li><strong>Organy publiczne</strong>, gdy zobowiązuje nas do tego prawo.</li>
