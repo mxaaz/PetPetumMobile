@@ -36,7 +36,7 @@
     <p>ApkaŁapka - mobile application for pet management</p>
   </header>
   <article>
-    <p class="meta">Last updated: 1 December 2026</p>
+    <p class="meta">Last updated: [DATA_PUBLIKACJI]</p>
 
     <h2>1. Who controls your data</h2>
     <p>
@@ -51,8 +51,9 @@
     </p>
     <p>
       This policy explains what data we process, why, on what legal basis, who we share it
-      with and what your rights are. It is for information only: using the App does not mean
-      you consent to anything. Where we need your consent, we ask for it separately.
+      with, how long we keep it and what your rights are. It is for information only: using
+      the App does not mean you consent to anything. Where we need your consent, we ask for it
+      separately.
     </p>
 
     <h2>2. What data we process</h2>
@@ -61,20 +62,28 @@
     <ul>
       <li><strong>Account data</strong>: email address and password (the password is stored securely by Firebase Authentication; we never see it). When you sign in with Google or Apple, we receive an account identifier, your email address and, if they provide it, your name and profile photo. Apple may provide a private relay address.</li>
       <li><strong>Pet data</strong>: name, species, breed, date of birth, weight, photos, visits, vaccinations, medications, deworming, test results, symptoms, feeding, hydration, litter box, grooming, activity, expenses, insurance, supplies and other entries.</li>
-      <li><strong>Contacts</strong>: vet details and emergency numbers you enter. Only enter other people's details if you are entitled to do so.</li>
-      <li><strong>Photos and attachments</strong>: photos from your camera or gallery and files attached to entries.</li>
+      <li><strong>Contacts</strong>: vet details and emergency numbers you enter. Only enter other people's details if you are entitled to do so (section 7).</li>
+      <li><strong>Photos and attachments</strong>: photos from your camera or gallery and files attached to entries, e.g. vaccination certificates, test results, PDF documents.</li>
       <li><strong>Reading text from photos</strong>: a photo of a test result or a food label is read by a text recognition engine (Google ML Kit) that runs only on your phone. Neither the photo nor the recognised text is sent to any server for this purpose.</li>
     </ul>
 
     <h3>2.2 Data generated while you use the App</h3>
     <ul>
-      <li><strong>Location</strong>: only when you open the clinic map and grant the system permission. Coordinates are sent to OpenStreetMap services (Nominatim, Overpass) to find nearby clinics. We do not store your location and never collect it in the background.</li>
+      <li><strong>Clinic map</strong>: only when you open the map and allow location on your phone, or type in a city or address. We send the coordinates or the text you typed to the Nominatim service (OpenStreetMap Foundation), and the map area to a public Overpass server (overpass-api.de, operated by FOSSGIS e.V., an association based in Germany) to find clinics. The operators of these servers see your phone's IP address. We do not store your location and never collect it in the background. On Android the App asks only for approximate location; on iOS the system may provide a precise one.</li>
       <li><strong>Food search</strong>: when you search for food by barcode or name, the barcode or name is sent to the Open Pet Food Facts database. When you paste a shop link, the App downloads that page directly from the shop. In both cases no data about you or your pet is sent.</li>
-      <li><strong>Usage statistics (only with consent)</strong>: Firebase Analytics records events such as “feature X opened” together with an installation identifier, device model, OS version and approximate country. We do not send the content of your entries, pet data or search queries. Without your consent statistics are switched off.</li>
-      <li><strong>Crash reports</strong>: Firebase Crashlytics collects crash information (stack trace, device model, OS and App version, installation identifier). This is pseudonymous data: it contains neither your email nor your entries.</li>
-      <li><strong>App verification</strong>: Firebase App Check (Google Play Integrity on Android, App Attest on iOS) checks that it is the genuine App connecting to our cloud. This protects your data from abuse.</li>
-      <li><strong>Ads (free version only)</strong>: Google AdMob shows ads and may use your device's advertising identifier. In the European Economic Area, the UK and Switzerland, Google's consent dialog asks for consent to personalised ads. On iOS the system also asks for tracking permission (App Tracking Transparency). Premium subscribers see no ads.</li>
-      <li><strong>Purchases</strong>: payments are handled by Google Play or the App Store. We never see your card details. RevenueCat receives your App account identifier and your purchase history and status in order to unlock Premium.</li>
+      <li><strong>Calendar</strong>: if you add a visit to your phone's calendar, the event is saved by the system and your calendar app, not by us. On iOS the event editor may ask for access to your contacts (location field); the App does not read or send your contacts.</li>
+      <li><strong>Usage statistics (only with your consent)</strong>: Firebase Analytics records events such as “feature X opened” together with an installation identifier, device model, OS version and approximate country. Google may determine an approximate location (country, region) from your IP address. We do not send the content of your entries, pet data or search queries. Without your consent statistics are switched off.</li>
+      <li><strong>Crash reports (on by default, you can switch them off)</strong>: Firebase Crashlytics stores an installation identifier on your phone and, after a crash, sends Google a description of the error (stack trace, device model, OS and App version, installation identifier). It does not send your email or your entries. We do this so the App stays stable and secure and we can fix bugs. Crash reports are on from first launch; the first launch screen tells you about it and lets you switch them off, and you can do so at any time under More → Privacy and terms; the App then stops sending them and deletes any reports still waiting to be sent. In versions older than [WERSJA_K2], crash reports have no off switch.</li>
+      <li><strong>App verification</strong>: Firebase App Check (Google Play Integrity on Android, App Attest on iOS) checks that it is the genuine App connecting to our cloud services. This protects data in the cloud from abuse.</li>
+      <li><strong>Access history</strong>: when you have an account and share or transfer a pet, we record these events in the cloud: an invitation created or cancelled, access revoked, a pet transferred. Each entry contains the date, the role, the access end date, your “Who is it for” label and the email address of the person who received access. You can see this history in the App. It also helps protect your data from unauthorised access. We do not record a device identifier in it.</li>
+      <li><strong>Ads (free version only)</strong>: shown by Google AdMob. In the European Economic Area, the UK and Switzerland, at first launch Google's consent dialog asks whether Google may store and read information on your phone (including the advertising identifier) and whether it may tailor ads to you. Your choice decides which ads you see:
+        <ul>
+          <li>personalised ads: if you agree to both;</li>
+          <li>non-personalised ads: if you agree only to storing and reading information on your phone; Google then uses the advertising identifier for frequency capping, ad statistics and fraud detection, but not to tailor ads to you;</li>
+          <li>limited ads: if you do not agree; Google then does not use the advertising identifier, only your IP address to deliver the ad, and may store on your phone information used solely to detect fraud.</li>
+        </ul>
+        Google AdMob may also determine an approximate location (city or region) from your IP address. On iOS the system also asks for tracking permission (App Tracking Transparency). You can change your choice at any time under More → Privacy and terms → Ad privacy settings. Outside these areas Google's consent dialog is not shown; you can limit ad personalisation in your phone settings (advertising ID on Android, tracking permission on iOS). Premium subscribers see no ads.</li>
+      <li><strong>Purchases</strong>: payments are handled by Google Play or the App Store. We never see your card details. RevenueCat receives your App account identifier (without an account: a random identifier assigned by RevenueCat) and your purchase history and status in order to unlock Premium.</li>
     </ul>
 
     <h3>2.3 The apkalapka.pl website</h3>
@@ -87,45 +96,68 @@
 
     <h2>3. Purposes and legal bases</h2>
     <ul>
-      <li><strong>Running the App, account, cloud sync, pet sharing, Premium, clinic map, food search</strong>: performance of the service contract (Art. 6(1)(b) GDPR).</li>
-      <li><strong>Usage statistics and personalised ads</strong>: your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time in the App Settings. Withdrawal does not affect processing carried out before it.</li>
-      <li><strong>Crash reports, app verification, security, non-personalised ads in the free version</strong>: our legitimate interest (Art. 6(1)(f) GDPR) in a stable and secure App and in funding the free version.</li>
+      <li><strong>Running the App, account, cloud sync, pet sharing and transfer, access history, Premium, clinic map, food search</strong>: performance of the service contract (Art. 6(1)(b) GDPR).</li>
+      <li><strong>Usage statistics, personalised and non-personalised ads</strong>: your consent (Art. 6(1)(a) GDPR and Art. 399 of the Polish Electronic Communications Law where information is stored on or read from your phone). You can withdraw it at any time under More → Privacy and terms. Withdrawal does not affect processing carried out before it.</li>
+      <li><strong>Crash reports</strong> (on by default, with an off switch in the App): our legitimate interest in a stable and secure App (Art. 6(1)(f) GDPR); storing and reading information on your phone for this purpose falls under the exception for what is necessary to provide the service (Art. 399(3)(2) of the Polish Electronic Communications Law). You can object to this processing at any time by switching crash reports off under More → Privacy and terms (no reason needed), or by writing to us.</li>
+      <li><strong>Limited ads</strong> (without your consent): our legitimate interest in funding the free version (Art. 6(1)(f) GDPR). For ads, Google is a separate controller of the data it collects itself; its rules are set out in Google's Privacy Policy.</li>
+      <li><strong>App verification and security of the service, including protecting data through the access history</strong>: our legitimate interest in a secure service (Art. 6(1)(f) GDPR); storing and reading information on your phone by App Check is necessary to provide the service you request (Art. 399(3)(2) of the Polish Electronic Communications Law).</li>
+      <li><strong>Storing other people's data entered by users</strong> (section 7): our legitimate interest in providing the service to the user (Art. 6(1)(f) GDPR).</li>
       <li><strong>Replying to messages, handling complaints, establishing and defending claims</strong>: our legitimate interest (Art. 6(1)(f) GDPR).</li>
+      <li><strong>Handling reports of illegal content and other obligations under the Digital Services Act</strong> (section 17 of the <a href="terms.html">Terms of Service</a>): legal obligation (Art. 6(1)(c) GDPR).</li>
       <li><strong>Accounting and tax obligations</strong> related to sales: legal obligation (Art. 6(1)(c) GDPR).</li>
     </ul>
     <p>
       Providing data is voluntary. You cannot create an account without an email address,
-      but you can use the App in guest mode, in which case your data stays on your phone only.
+      but you can use the App in guest mode, in which case we store your data on your phone.
     </p>
     <p>
       We do not make decisions about you based solely on automated processing that produce
       legal effects. Calculations in the App (e.g. calories, weight trends, test result
-      ranges) are for information only.
+      ranges) are for information only. Personalised ads (only with your consent) involve
+      profiling by Google for advertising; it does not produce legal effects for you.
     </p>
 
     <h2>4. Where data is stored</h2>
     <p>
       <strong>On your phone</strong>: the App database is encrypted (AES-256). Photos,
-      attachments and automatic weekly backups are stored in the App's private folder,
-      protected by the phone's operating system, but not additionally encrypted by the App.
-      An export file you create yourself is not encrypted: keep it safe. Data on your phone may also be included in your system backup
-      (Google or iCloud) if it is enabled; such backups are governed by Google or Apple.
+      attachments and backups are stored in the App's private folder, protected by the phone's
+      operating system, but not additionally encrypted by the App. An export file you create
+      yourself is not encrypted: keep it safe.
     </p>
     <p>
-      <strong>In the cloud</strong>: when you are signed in, pet data and photos are synced to
-      Google Firebase (Firestore and Storage). Only you and the people you share a pet with
-      can access them. Connections are encrypted (TLS).
+      <strong>Weekly backup</strong>: it is on by default; you can turn it off under More →
+      Backup. It contains all pet data in a JSON file that is not encrypted. On Android, if
+      Google backup is on, this file is included in it (and in transfers to a new phone). On
+      iOS the App's data, including this file, may be included in your iCloud backup if it is
+      on. Such backups are governed by Google or Apple.
+    </p>
+    <p>
+      <strong>In the cloud</strong>: when you are signed in, pet data, photos and attachments
+      (e.g. vaccination certificates, test results, PDF documents) are synced to Google
+      Firebase (Firestore and Storage). Data in the cloud is seen by you and the people you
+      share a pet with. Connections are encrypted (TLS).
+    </p>
+    <p>
+      Photos and attachments in the cloud have long, random download addresses that cannot
+      be guessed. A person you share a pet with receives these addresses together with the
+      data. If they saved an address or a file, they can open it even after you revoke access.
+      So share a pet only with people you trust.
     </p>
 
     <h2>5. Who we share data with</h2>
+    <p><strong>Processors acting on our behalf:</strong></p>
     <ul>
-      <li><strong>Google</strong> (Google Ireland Ltd / Google LLC): Firebase Authentication, Firestore, Storage, Crashlytics, Analytics, App Check, AdMob, ML Kit (runs on the phone), Google sign-in. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
-      <li><strong>Apple</strong>: Sign in with Apple, App Store, App Tracking Transparency.</li>
+      <li><strong>Google</strong> (Google Ireland Ltd / Google LLC): Firebase Authentication, Firestore, Storage, Crashlytics, Analytics, App Check, ML Kit (runs on the phone). <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy</a>.</li>
       <li><strong>RevenueCat, Inc.</strong>: subscription management. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat privacy</a>.</li>
-      <li><strong>OpenStreetMap Foundation</strong> and Overpass servers: map and clinic search (coordinates only).</li>
-      <li><strong>Open Pet Food Facts</strong>: food database (barcode or product name only).</li>
       <li><strong>GitHub, Inc.</strong> and <strong>Cloudflare, Inc.</strong>: website hosting and statistics.</li>
-      <li><strong>People you share a pet with</strong> (section 6).</li>
+    </ul>
+    <p><strong>Separate controllers who process data under their own rules:</strong></p>
+    <ul>
+      <li><strong>Google</strong>: AdMob, Google sign-in, Google Play. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
+      <li><strong>Apple</strong>: Sign in with Apple, App Store, App Tracking Transparency.</li>
+      <li><strong>OpenStreetMap Foundation</strong> (Nominatim) and <strong>FOSSGIS e.V.</strong> (Overpass): place and clinic search (coordinates or a typed address, IP address).</li>
+      <li><strong>Open Pet Food Facts</strong>: food database (barcode or product name only).</li>
+      <li><strong>People you share or transfer a pet to</strong> (section 6).</li>
       <li><strong>Public authorities</strong>, where required by law.</li>
     </ul>
     <p>
@@ -136,7 +168,7 @@
       Cloudflare may process data in the USA. We rely on the European Commission's adequacy
       decision (EU-US Data Privacy Framework) for companies certified under it and on the
       European Commission's Standard Contractual Clauses. You can request a copy of these
-      safeguards by writing to us.
+      safeguards by writing to us. The OpenStreetMap Foundation is based in the United Kingdom; the European Commission has found that the UK ensures an adequate level of data protection (decision of 2021, renewed in December 2025), so no additional safeguards are needed.
     </p>
 
     <h2>6. Sharing or transferring a pet to other people</h2>
@@ -159,34 +191,55 @@
       copy the pet's history to their account: visits, vaccinations, deworming, medications, test
       results, weight, logs, feeding, grooming, photos and attachments. Expenses stay with you.
       Any sharing of that pet with other people ends with the transfer. The copy in the new
-      owner's account stays even if you delete the pet from "Handed over" or delete your account.
+      owner's account stays even if you delete the pet from “Handed over” or delete your account.
     </p>
     <p>
-      The person who accepted the invitation sees your email address and the pet's name, and you
-      see their email address. You can revoke shared access at any time. You are responsible for
-      choosing whom to invite; the invited person is responsible for what they do with the data
-      they have seen or received.
+      A person who has received an invitation code from you sees your email address and the
+      pet's name as soon as they open it, before accepting. After they accept, you see their
+      email address. You can revoke shared access at any time (on files saved earlier: section
+      4). You are responsible for choosing whom to invite; the invited person is responsible
+      for what they do with the data they have seen or received.
     </p>
 
-    <h2>7. How long we keep data</h2>
+    <h2>7. Other people's data entered by users</h2>
+    <p>
+      Users may record other people's data in the App: contact details of vets and clinics,
+      emergency numbers, names of carers in notes. They do so for their own purposes. We store
+      this data on the user's phone and, if they have an account, also in our cloud (Google
+      Firebase), only to provide the service to them. We do not use it for other purposes, we
+      do not contact these people and we do not share the data with anyone other than the
+      processors in section 5 and the people the user shares or transfers a pet to. Legal
+      basis: our legitimate interest in providing the service to the user (Art. 6(1)(f) GDPR).
+      The data disappears when the user deletes it or deletes their account.
+    </p>
+    <p>
+      If someone has entered your data in the App, you have the rights described in section 9,
+      including the right to object. Write to us. We do not review account content, so we may
+      ask you to indicate whose account it concerns, or pass your request on to the user.
+    </p>
+
+    <h2>8. How long we keep data</h2>
     <ul>
       <li><strong>Data on your phone</strong>: until you delete it in the App, delete your account or uninstall the App.</li>
-      <li><strong>Cloud data</strong>: until you delete your account. Account deletion immediately removes pet data, photos, invitations and shares from our cloud; Google's backups are cleared as part of their rotation cycle.</li>
+      <li><strong>Weekly backups on your phone</strong>: the App keeps the 4 most recent backups and deletes older ones itself. They also disappear when you uninstall the App; copies in your Google or iCloud backup follow the rules of those services.</li>
+      <li><strong>Cloud data</strong>: until you delete your account. Account deletion immediately removes pet data, photos, attachments, invitations, shares and the access history from our cloud; Google's backups are cleared as part of their rotation cycle.</li>
+      <li><strong>Photos and attachments of a deleted entry</strong>: when you delete an entry, we delete its files from the cloud and from your phone once the time for “Undo” has passed. A lack of internet at that moment may delay this.</li>
+      <li><strong>Access history</strong>: 12 months from the event, or earlier if you delete your account.</li>
       <li><strong>Usage statistics</strong>: no longer than 14 months.</li>
       <li><strong>Crash reports</strong>: up to 90 days.</li>
-      <li><strong>Purchase data</strong> at RevenueCat: until your account is deleted, or earlier at your request. Google and Apple also keep transaction history under their own rules. Data needed for tax settlements is kept for the period required by law.</li>
-      <li><strong>Correspondence</strong>: up to 3 years after the matter is closed, because of possible claims.</li>
+      <li><strong>Purchase data at RevenueCat</strong> (identifier, purchase history and status): if you have an account, kept until you delete it. After you delete your account, we delete it at RevenueCat within 30 days, or sooner at your request. Without an account, RevenueCat knows you only by a random identifier stored on your phone, and we do not know whose it is. We will delete such data at your request: write to us and give the order number from your Google Play or App Store purchase confirmation, which lets us find it. If you have not bought anything, the record contains only that identifier and we have no way to link it to you. If you later create an account, the record is merged with the account and the rules for accounts apply. Google and Apple also keep transaction history under their own rules. Data needed for tax settlements is kept for the period required by law.</li>
+      <li><strong>Correspondence</strong>, including content reports: up to 3 years after the matter is closed, because of possible claims.</li>
     </ul>
 
-    <h2>8. Your rights</h2>
+    <h2>9. Your rights</h2>
     <ul>
       <li><strong>Access and a copy of your data</strong>: More → Backup → Export my data, or email us.</li>
       <li><strong>Rectification</strong>: edit any entry in the App.</li>
-      <li><strong>Erasure</strong>: More → Delete account, or via the <a href="account-deletion.html">account deletion page</a>.</li>
-      <li><strong>Restriction of processing.</strong></li>
+      <li><strong>Erasure</strong>: More → Account → Delete account (the account card at the top of the More tab opens the Account screen), or via the <a href="account-deletion.html">account deletion page</a>.</li>
+      <li><strong>Restriction of processing</strong>: write to us.</li>
       <li><strong>Data portability</strong>: JSON export.</li>
-      <li><strong>Objection</strong> to processing based on our legitimate interest (e.g. crash reports), on grounds relating to your particular situation.</li>
-      <li><strong>Withdrawal of consent</strong> to statistics and personalised ads: in the App Settings, at any time.</li>
+      <li><strong>Objection</strong> to processing based on our legitimate interest (e.g. crash reports, limited ads, app verification, access history), on grounds relating to your particular situation.</li>
+      <li><strong>Withdrawal of consent</strong> to statistics and ads, and <strong>switching off crash reports</strong>: under More → Privacy and terms, at any time.</li>
       <li><strong>Complaint to a supervisory authority</strong>: in Poland the President of the Personal Data Protection Office (UODO), ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl" target="_blank" rel="noopener">uodo.gov.pl</a>, or the authority in your EU country of residence.</li>
     </ul>
     <p>
@@ -195,7 +248,7 @@
       replying from the address it is registered to.
     </p>
 
-    <h2>9. California residents (CCPA)</h2>
+    <h2>10. California residents (CCPA)</h2>
     <p>
       You have the right to know what personal information we have collected about you, to
       request its deletion and not to be discriminated against for exercising these rights.
@@ -203,18 +256,22 @@
       <a href="mailto:apkalapka.support@gmail.com">apkalapka.support@gmail.com</a>.
     </p>
 
-    <h2>10. Children</h2>
+    <h2>11. Age</h2>
     <p>
-      The App is not intended for children under 13. People under 16 may use it only with
-      the consent of a parent or legal guardian. If you believe a child has given us data
-      without such consent, write to us and we will delete it.
+      The App is not intended for children under 13. If you are 13 to 15 years old, do not
+      give consent to statistics and ads: in Poland a person can give consent
+      on their own from the age of 16, and for a younger person a parent or legal guardian
+      gives it. The App works the same without these consents. An account and sync do not
+      require consent, because they are based on the contract. If you believe a child under 13
+      is using the App, write to us and we will delete their account and data.
     </p>
 
-    <h2>11. Security</h2>
+    <h2>12. Security</h2>
     <p>
       We use database encryption on the phone (AES-256), encrypted connections (TLS), cloud
-      access rules limiting reads to the owner and the people they share a pet with, and app
-      verification (App Check). No method is, however, 100% secure.
+      access rules limiting reads to the owner and the people they share a pet with (on file
+      addresses: section 4), and app verification (App Check). No method is, however, 100%
+      secure.
     </p>
     <p>
       <strong>Data breaches</strong>: if a breach occurs that may affect you, we will report it
@@ -223,14 +280,14 @@
       delay (Articles 33 and 34 GDPR).
     </p>
 
-    <h2>12. Changes to this policy</h2>
+    <h2>13. Changes to this policy</h2>
     <p>
       When the way we process data changes, we will update this page and the date at the top.
-      We will announce significant changes in the App in advance. If a change requires your
-      consent, we will ask for it separately.
+      We will announce significant changes in the App. If a change requires your consent, we
+      will ask for it separately.
     </p>
 
-    <h2>13. Contact</h2>
+    <h2>14. Contact</h2>
     <p>
       Mateusz Sobstyl IT Solution<br />
       ul. Dożynkowa 38B/35, 20-223 Lublin, Poland<br />

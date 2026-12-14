@@ -36,7 +36,7 @@
     <p>ApkaŁapka - mobilna aplikacja do zarządzania zwierzętami domowymi</p>
   </header>
   <article>
-    <p class="meta">Ostatnia aktualizacja: 1 grudnia 2026</p>
+    <p class="meta">Ostatnia aktualizacja: [DATA_PUBLIKACJI]</p>
 
     <h2>1. Kto jest administratorem Twoich danych</h2>
     <p>
@@ -51,8 +51,9 @@
     </p>
     <p>
       Ta polityka opisuje, jakie dane przetwarzamy, po co, na jakiej podstawie, komu je
-      powierzamy i jakie masz prawa. Ma charakter informacyjny: korzystanie z Aplikacji nie
-      oznacza zgody na cokolwiek. Tam, gdzie potrzebujemy Twojej zgody, prosimy o nią osobno.
+      przekazujemy, jak długo je przechowujemy i jakie masz prawa. Ma charakter informacyjny:
+      korzystanie z Aplikacji nie oznacza zgody na cokolwiek. Tam, gdzie potrzebujemy Twojej
+      zgody, prosimy o nią osobno.
     </p>
 
     <h2>2. Jakie dane przetwarzamy</h2>
@@ -61,20 +62,28 @@
     <ul>
       <li><strong>Dane konta</strong>: adres e-mail i hasło (hasło przechowuje Firebase Authentication w postaci zabezpieczonej, my go nie widzimy). Przy logowaniu przez Google lub Apple dostajemy od nich identyfikator konta, adres e-mail oraz, jeśli je przekażą, imię i zdjęcie profilowe. Apple może przekazać ukryty adres przekierowujący.</li>
       <li><strong>Dane pupili</strong>: imię, gatunek, rasa, data urodzenia, waga, zdjęcia, wizyty, szczepienia, leki, odrobaczanie, wyniki badań, objawy, karmienie, nawodnienie, kuweta, pielęgnacja, aktywność, wydatki, ubezpieczenie, zapasy i inne wpisy.</li>
-      <li><strong>Kontakty</strong>: dane weterynarzy i numery alarmowe, które sam/a wpisujesz. Jeśli wpisujesz dane innych osób, zrób to tylko wtedy, gdy masz do tego prawo.</li>
-      <li><strong>Zdjęcia i załączniki</strong>: zdjęcia z aparatu lub galerii oraz pliki dołączane do wpisów.</li>
+      <li><strong>Kontakty</strong>: dane weterynarzy i numery alarmowe, które sam/a wpisujesz. Jeśli wpisujesz dane innych osób, zrób to tylko wtedy, gdy masz do tego prawo (sekcja 7).</li>
+      <li><strong>Zdjęcia i załączniki</strong>: zdjęcia z aparatu lub galerii oraz pliki dołączane do wpisów, np. zaświadczenia szczepień, wyniki badań, dokumenty PDF.</li>
       <li><strong>Odczyt tekstu ze zdjęć</strong>: zdjęcie wyniku badania albo etykiety karmy jest odczytywane przez mechanizm rozpoznawania tekstu (Google ML Kit) działający wyłącznie na Twoim telefonie. Ani zdjęcie, ani odczytany tekst nie trafiają w tym celu na żadne serwery.</li>
     </ul>
 
     <h3>2.2 Dane powstające podczas korzystania z Aplikacji</h3>
     <ul>
-      <li><strong>Lokalizacja</strong>: tylko gdy otworzysz mapę klinik i udzielisz zgody systemowej. Współrzędne są wysyłane do usług OpenStreetMap (Nominatim, Overpass), żeby znaleźć kliniki w okolicy. Nie zapisujemy lokalizacji i nie zbieramy jej w tle.</li>
+      <li><strong>Mapa klinik</strong>: tylko gdy otworzysz mapę i zgodzisz się na lokalizację w telefonie albo wpiszesz miasto lub adres. Do usługi Nominatim (OpenStreetMap Foundation) wysyłamy współrzędne albo wpisany przez Ciebie tekst, a do publicznego serwera Overpass (overpass-api.de, prowadzony przez FOSSGIS e.V., stowarzyszenie z Niemiec) obszar mapy, żeby znaleźć kliniki. Operatorzy tych serwerów widzą adres IP Twojego telefonu. Nie zapisujemy lokalizacji i nie zbieramy jej w tle. Na Androidzie Aplikacja prosi tylko o przybliżoną lokalizację, na iOS system może przekazać dokładną.</li>
       <li><strong>Wyszukiwanie karmy</strong>: gdy wyszukujesz karmę po kodzie kreskowym lub nazwie, kod albo nazwa trafiają do bazy Open Pet Food Facts. Gdy wklejasz link do sklepu, Aplikacja pobiera tę stronę bezpośrednio ze sklepu. W obu przypadkach nie wysyłamy danych o Tobie ani o pupilu.</li>
-      <li><strong>Statystyki użytkowania (tylko za zgodą)</strong>: Firebase Analytics zapisuje zdarzenia w rodzaju „otwarto funkcję X” razem z identyfikatorem instalacji, modelem urządzenia, wersją systemu i przybliżonym krajem. Nie wysyłamy treści wpisów, danych pupili ani treści wyszukiwań. Bez Twojej zgody statystyki są wyłączone.</li>
-      <li><strong>Raporty awarii</strong>: Firebase Crashlytics zbiera informacje o awarii (ślad błędu, model urządzenia, wersja systemu i Aplikacji, identyfikator instalacji). To dane pseudonimowe: nie zawierają Twojego e-maila ani wpisów.</li>
-      <li><strong>Weryfikacja aplikacji</strong>: Firebase App Check (Google Play Integrity na Androidzie, App Attest na iOS) sprawdza, czy z naszą chmurą łączy się prawdziwa Aplikacja. Chroni to Twoje dane przed nadużyciami.</li>
-      <li><strong>Reklamy (tylko wersja bezpłatna)</strong>: Google AdMob wyświetla reklamy i może używać identyfikatora reklamowego urządzenia. W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii o zgodę na reklamy spersonalizowane pyta okno zgody Google. Na iOS system dodatkowo pyta o zgodę na śledzenie (App Tracking Transparency). Subskrybenci Premium nie widzą reklam.</li>
-      <li><strong>Zakupy</strong>: płatności obsługuje Google Play albo App Store. Nie widzimy danych Twojej karty. RevenueCat dostaje identyfikator Twojego konta w Aplikacji oraz historię i status zakupów, żeby odblokować Premium.</li>
+      <li><strong>Kalendarz</strong>: jeśli dodasz wizytę do kalendarza telefonu, wydarzenie zapisuje system i Twoja aplikacja kalendarza, a nie my. Na iOS edytor wydarzenia może poprosić o dostęp do kontaktów (pole miejsca); Aplikacja nie odczytuje ani nie wysyła Twoich kontaktów.</li>
+      <li><strong>Statystyki użytkowania (tylko za Twoją zgodą)</strong>: Firebase Analytics zapisuje zdarzenia w rodzaju „otwarto funkcję X” razem z identyfikatorem instalacji, modelem urządzenia, wersją systemu i przybliżonym krajem. Google może określić przybliżoną lokalizację (kraj, region) na podstawie adresu IP. Nie wysyłamy treści wpisów, danych pupili ani treści wyszukiwań. Bez Twojej zgody statystyki są wyłączone.</li>
+      <li><strong>Raporty awarii (domyślnie włączone, możesz je wyłączyć)</strong>: Firebase Crashlytics zapisuje na telefonie identyfikator instalacji i po awarii wysyła do Google opis błędu (ślad błędu, model urządzenia, wersja systemu i Aplikacji, identyfikator instalacji). Nie wysyła Twojego e-maila ani wpisów. Robimy to, żeby Aplikacja była stabilna i bezpieczna oraz żebyśmy mogli naprawiać błędy. Raporty są włączone od pierwszego uruchomienia; ekran pierwszego uruchomienia informuje o tym i pozwala je wyłączyć, a w każdej chwili zrobisz to w Więcej → Prywatność i zasady; Aplikacja przestaje wtedy je wysyłać i usuwa raporty, które czekały jeszcze na wysłanie. W wersjach starszych niż [WERSJA_K2] raporty awarii nie mają wyłącznika.</li>
+      <li><strong>Weryfikacja aplikacji</strong>: Firebase App Check (Google Play Integrity na Androidzie, App Attest na iOS) sprawdza, czy z naszymi usługami w chmurze łączy się prawdziwa Aplikacja. Chroni to dane w chmurze przed nadużyciami.</li>
+      <li><strong>Historia dostępów</strong>: gdy masz konto i udostępniasz albo przekazujesz pupila, zapisujemy w chmurze zdarzenia: utworzenie i anulowanie zaproszenia, cofnięcie dostępu, przekazanie pupila. Wpis zawiera datę, rolę, termin dostępu, Twój podpis „Dla kogo” i adres e-mail osoby, która dostała dostęp. Widzisz tę historię w Aplikacji. Służy też ochronie Twoich danych przed nieuprawnionym dostępem. Nie zapisujemy w niej identyfikatora urządzenia.</li>
+      <li><strong>Reklamy (tylko wersja bezpłatna)</strong>: wyświetla je Google AdMob. W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii przy pierwszym uruchomieniu okno zgody Google pyta, czy Google może zapisywać i odczytywać informacje na Twoim telefonie (w tym identyfikator reklamowy) i czy może dopasowywać reklamy do Ciebie. Od Twojego wyboru zależy, jakie reklamy zobaczysz:
+        <ul>
+          <li>reklamy spersonalizowane: gdy zgodzisz się na jedno i drugie;</li>
+          <li>reklamy niespersonalizowane: gdy zgodzisz się tylko na zapis i odczyt na telefonie; Google używa wtedy identyfikatora reklamowego do limitu wyświetleń, statystyk reklam i wykrywania nadużyć, ale nie do dopasowania reklam do Ciebie;</li>
+          <li>reklamy ograniczone: gdy się nie zgodzisz; Google nie używa wtedy identyfikatora reklamowego, a jedynie adresu IP, żeby dostarczyć reklamę, i może zapisać na telefonie informacje służące wyłącznie do wykrywania nadużyć.</li>
+        </ul>
+        Google AdMob może też określać przybliżoną lokalizację (miasto lub region) na podstawie adresu IP. Na iOS system pyta dodatkowo o zgodę na śledzenie (App Tracking Transparency). Wybór zmienisz w każdej chwili w Więcej → Prywatność i zasady → Ustawienia prywatności reklam. Poza tymi obszarami okno zgody Google się nie pokazuje; personalizację reklam ograniczysz w ustawieniach telefonu (identyfikator reklamowy na Androidzie, zgoda na śledzenie na iOS). Subskrybenci Premium nie widzą reklam.</li>
+      <li><strong>Zakupy</strong>: płatności obsługuje Google Play albo App Store. Nie widzimy danych Twojej karty. RevenueCat dostaje identyfikator Twojego konta w Aplikacji (bez konta: losowy identyfikator nadany przez RevenueCat) oraz historię i status zakupów, żeby odblokować Premium.</li>
     </ul>
 
     <h3>2.3 Strona apkalapka.pl</h3>
@@ -87,47 +96,69 @@
 
     <h2>3. Cele i podstawy prawne</h2>
     <ul>
-      <li><strong>Działanie Aplikacji, konto, synchronizacja w chmurze, udostępnianie pupila, Premium, mapa klinik, wyszukiwanie karmy</strong>: wykonanie umowy o świadczenie usługi (art. 6 ust. 1 lit. b RODO).</li>
-      <li><strong>Statystyki użytkowania i reklamy spersonalizowane</strong>: Twoja zgoda (art. 6 ust. 1 lit. a RODO). Zgodę możesz w każdej chwili wycofać w Ustawieniach Aplikacji. Wycofanie nie wpływa na zgodność z prawem przetwarzania sprzed wycofania.</li>
-      <li><strong>Raporty awarii, weryfikacja aplikacji, bezpieczeństwo, reklamy niespersonalizowane w wersji bezpłatnej</strong>: nasz prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO), czyli stabilna i bezpieczna Aplikacja oraz finansowanie darmowej wersji.</li>
+      <li><strong>Działanie Aplikacji, konto, synchronizacja w chmurze, udostępnianie i przekazanie pupila, historia dostępów, Premium, mapa klinik, wyszukiwanie karmy</strong>: wykonanie umowy o świadczenie usługi (art. 6 ust. 1 lit. b RODO).</li>
+      <li><strong>Statystyki użytkowania, reklamy spersonalizowane i niespersonalizowane</strong>: Twoja zgoda (art. 6 ust. 1 lit. a RODO oraz art. 399 Prawa komunikacji elektronicznej, gdy chodzi o zapis i odczyt informacji na telefonie). Zgodę możesz w każdej chwili wycofać w Więcej → Prywatność i zasady. Wycofanie nie wpływa na zgodność z prawem przetwarzania sprzed wycofania.</li>
+      <li><strong>Raporty awarii</strong> (domyślnie włączone, z wyłącznikiem w Aplikacji): nasz prawnie uzasadniony interes w stabilnej i bezpiecznej Aplikacji (art. 6 ust. 1 lit. f RODO); zapis i odczyt informacji na telefonie w tym celu mieści się w wyjątku dla tego, co konieczne do świadczenia usługi (art. 399 ust. 3 pkt 2 Prawa komunikacji elektronicznej). Sprzeciw wobec tego przetwarzania wyrazisz w każdej chwili, wyłączając raporty w Więcej → Prywatność i zasady (bez podawania powodu), albo pisząc do nas.</li>
+      <li><strong>Reklamy ograniczone</strong> (bez Twojej zgody): nasz prawnie uzasadniony interes, czyli finansowanie bezpłatnej wersji (art. 6 ust. 1 lit. f RODO). Przy reklamach Google jest odrębnym administratorem danych, które sam zbiera; zasady opisuje Polityka prywatności Google.</li>
+      <li><strong>Weryfikacja aplikacji i bezpieczeństwo usługi, w tym ochrona danych przez historię dostępów</strong>: nasz prawnie uzasadniony interes w bezpiecznej usłudze (art. 6 ust. 1 lit. f RODO); zapis i odczyt informacji na telefonie przez App Check jest konieczny do świadczenia usługi, o którą prosisz (art. 399 ust. 3 pkt 2 Prawa komunikacji elektronicznej).</li>
+      <li><strong>Przechowywanie danych innych osób wpisanych przez użytkowników</strong> (sekcja 7): nasz prawnie uzasadniony interes w świadczeniu usługi użytkownikowi (art. 6 ust. 1 lit. f RODO).</li>
       <li><strong>Odpowiedzi na wiadomości, obsługa reklamacji, dochodzenie i obrona roszczeń</strong>: nasz prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO).</li>
+      <li><strong>Obsługa zgłoszeń nielegalnych treści i inne obowiązki z aktu o usługach cyfrowych</strong> (punkt 17 <a href="terms-pl.html">Regulaminu</a>): obowiązek prawny (art. 6 ust. 1 lit. c RODO).</li>
       <li><strong>Obowiązki księgowe i podatkowe</strong> związane ze sprzedażą: obowiązek prawny (art. 6 ust. 1 lit. c RODO).</li>
     </ul>
     <p>
       Podanie danych jest dobrowolne. Bez adresu e-mail nie założysz konta, ale możesz
-      korzystać z Aplikacji w trybie gościa, wtedy dane zostają wyłącznie na telefonie.
+      korzystać z Aplikacji w trybie gościa, wtedy dane zapisujemy na telefonie.
     </p>
     <p>
       Nie podejmujemy wobec Ciebie decyzji opartych wyłącznie na zautomatyzowanym
       przetwarzaniu, które wywoływałyby skutki prawne. Wyliczenia w Aplikacji (np. kalorie,
-      trendy wagi, zakresy wyników badań) mają charakter wyłącznie informacyjny.
+      trendy wagi, zakresy wyników badań) mają charakter wyłącznie informacyjny. Reklamy
+      spersonalizowane (tylko za Twoją zgodą) oznaczają profilowanie przez Google na potrzeby
+      reklam; nie wywołuje ono wobec Ciebie skutków prawnych.
     </p>
 
     <h2>4. Gdzie są przechowywane dane</h2>
     <p>
       <strong>Na telefonie</strong>: baza danych Aplikacji jest szyfrowana (AES-256).
-      Zdjęcia, załączniki i automatyczne cotygodniowe kopie zapasowe są zapisywane w
-      prywatnym katalogu Aplikacji, chronionym przez system telefonu, ale nie są dodatkowo
-      szyfrowane przez Aplikację. Plik eksportu, który sam/a utworzysz, nie jest szyfrowany:
-      przechowuj go rozważnie. Dane z telefonu mogą też trafić do kopii zapasowej
-      systemu (Google lub iCloud), jeśli masz ją włączoną; zasady takiej kopii określa Google
-      albo Apple.
+      Zdjęcia, załączniki i kopie zapasowe są zapisywane w prywatnym katalogu Aplikacji,
+      chronionym przez system telefonu, ale nie są dodatkowo szyfrowane przez Aplikację. Plik
+      eksportu, który sam/a utworzysz, nie jest szyfrowany: przechowuj go rozważnie.
     </p>
     <p>
-      <strong>W chmurze</strong>: gdy jesteś zalogowany/a, dane pupili i zdjęcia są
-      synchronizowane z Google Firebase (Firestore i Storage). Dostęp do nich mają tylko Ty
-      i osoby, którym udostępnisz pupila. Połączenia są szyfrowane (TLS).
+      <strong>Kopia tygodniowa</strong>: jest domyślnie włączona; wyłączysz ją w Więcej →
+      Kopia zapasowa. Zawiera wszystkie dane pupili w pliku JSON, który nie jest zaszyfrowany.
+      Na Androidzie, jeśli masz włączoną kopię zapasową Google, ten plik trafia do niej (i przy
+      przenoszeniu danych na nowy telefon). Na iOS dane Aplikacji, w tym ten plik, mogą trafić
+      do kopii iCloud, jeśli ją masz włączoną. Zasady takich kopii określa Google albo Apple.
+    </p>
+    <p>
+      <strong>W chmurze</strong>: gdy jesteś zalogowany/a, dane pupili, zdjęcia i załączniki
+      (np. zaświadczenia szczepień, wyniki badań, dokumenty PDF) są synchronizowane z Google
+      Firebase (Firestore i Storage). Dane w chmurze widzisz Ty i osoby, którym udostępnisz
+      pupila. Połączenia są szyfrowane (TLS).
+    </p>
+    <p>
+      Zdjęcia i załączniki w chmurze mają długie, losowe adresy pobierania, których nie da się
+      odgadnąć. Osoba, której udostępniłeś/aś pupila, dostaje te adresy razem z danymi. Jeśli
+      zapisała adres albo plik, może go otworzyć także po cofnięciu dostępu. Udostępniaj więc
+      pupila tylko osobom, którym ufasz.
     </p>
 
-    <h2>5. Komu powierzamy dane</h2>
+    <h2>5. Komu przekazujemy dane</h2>
+    <p><strong>Podmioty przetwarzające dane w naszym imieniu:</strong></p>
     <ul>
-      <li><strong>Google</strong> (Google Ireland Ltd / Google LLC): Firebase Authentication, Firestore, Storage, Crashlytics, Analytics, App Check, AdMob, ML Kit (działa na telefonie), logowanie Google. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase a prywatność</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Polityka prywatności Google</a>.</li>
-      <li><strong>Apple</strong>: logowanie przez Apple, App Store, App Tracking Transparency.</li>
+      <li><strong>Google</strong> (Google Ireland Ltd / Google LLC): Firebase Authentication, Firestore, Storage, Crashlytics, Analytics, App Check, ML Kit (działa na telefonie). <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase a prywatność</a>.</li>
       <li><strong>RevenueCat, Inc.</strong>: obsługa subskrypcji. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Prywatność RevenueCat</a>.</li>
-      <li><strong>OpenStreetMap Foundation</strong> i serwery Overpass: mapa i wyszukiwanie klinik (tylko współrzędne).</li>
-      <li><strong>Open Pet Food Facts</strong>: baza karm (tylko kod kreskowy lub nazwa produktu).</li>
       <li><strong>GitHub, Inc.</strong> i <strong>Cloudflare, Inc.</strong>: hosting i statystyki strony.</li>
-      <li><strong>Osoby, którym udostępnisz pupila</strong> (sekcja 6).</li>
+    </ul>
+    <p><strong>Odrębni administratorzy, którzy przetwarzają dane według własnych zasad:</strong></p>
+    <ul>
+      <li><strong>Google</strong>: AdMob, logowanie przez Google, Google Play. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Polityka prywatności Google</a>.</li>
+      <li><strong>Apple</strong>: logowanie przez Apple, App Store, App Tracking Transparency.</li>
+      <li><strong>OpenStreetMap Foundation</strong> (Nominatim) i <strong>FOSSGIS e.V.</strong> (Overpass): wyszukiwanie miejsc i klinik (współrzędne albo wpisany adres, adres IP).</li>
+      <li><strong>Open Pet Food Facts</strong>: baza karm (tylko kod kreskowy lub nazwa produktu).</li>
+      <li><strong>Osoby, którym udostępnisz albo przekażesz pupila</strong> (sekcja 6).</li>
       <li><strong>Organy publiczne</strong>, gdy zobowiązuje nas do tego prawo.</li>
     </ul>
     <p>
@@ -138,7 +169,7 @@
       mogą przetwarzać dane w USA. Opieramy się na decyzji Komisji Europejskiej o
       odpowiednim stopniu ochrony (EU-US Data Privacy Framework) w przypadku firm, które do
       niego przystąpiły, oraz na standardowych klauzulach umownych Komisji Europejskiej.
-      Kopię zabezpieczeń możesz uzyskać, pisząc do nas.
+      Kopię zabezpieczeń możesz uzyskać, pisząc do nas. OpenStreetMap Foundation ma siedzibę w Wielkiej Brytanii; dla Wielkiej Brytanii Komisja Europejska stwierdziła odpowiedni stopień ochrony danych (decyzja z 2021 roku, odnowiona w grudniu 2025), więc dodatkowe zabezpieczenia nie są potrzebne.
     </p>
 
     <h2>6. Udostępnianie i przekazanie pupila innym osobom</h2>
@@ -163,31 +194,53 @@
       także wtedy, gdy usuniesz pupila z „Oddane” albo usuniesz swoje konto.
     </p>
     <p>
-      Osoba, która przyjęła zaproszenie, widzi Twój adres e-mail i imię pupila, a Ty widzisz jej
-      adres e-mail. Udostępniony dostęp możesz cofnąć w każdej chwili. Odpowiadasz za wybór osób,
-      które zapraszasz; za to, co zaproszona osoba zrobi z danymi, które zobaczyła albo dostała,
-      odpowiada ona sama.
+      Osoba, która dostała od Ciebie kod zaproszenia, widzi Twój adres e-mail i imię pupila już
+      przy jego otwarciu, przed przyjęciem. Po przyjęciu Ty widzisz jej adres e-mail.
+      Udostępniony dostęp możesz cofnąć w każdej chwili (o plikach zapisanych wcześniej:
+      sekcja 4). Odpowiadasz za wybór osób, które zapraszasz; za to, co zaproszona osoba zrobi
+      z danymi, które zobaczyła albo dostała, odpowiada ona sama.
     </p>
 
-    <h2>7. Jak długo przechowujemy dane</h2>
+    <h2>7. Dane innych osób wpisane przez użytkowników</h2>
+    <p>
+      Użytkownicy mogą zapisywać w Aplikacji dane innych osób: kontakty do lekarzy weterynarii
+      i klinik, numery alarmowe, imiona opiekunów w notatkach. Robią to na własne potrzeby.
+      Przechowujemy te dane na telefonie użytkownika, a gdy ma konto, także w naszej chmurze
+      (Google Firebase), tylko po to, żeby świadczyć mu usługę. Nie używamy ich do innych
+      celów, nie kontaktujemy się z tymi osobami i nie przekazujemy ich nikomu poza
+      podmiotami przetwarzającymi z sekcji 5 i osobami, którym użytkownik udostępni albo
+      przekaże pupila. Podstawa: nasz prawnie uzasadniony interes w świadczeniu usługi
+      użytkownikowi (art. 6 ust. 1 lit. f RODO). Dane znikają, gdy użytkownik je usunie albo
+      usunie konto.
+    </p>
+    <p>
+      Jeśli Twoje dane ktoś wpisał do Aplikacji, masz prawa opisane w sekcji 9, w tym prawo
+      sprzeciwu. Napisz do nas. Nie przeglądamy treści kont, więc możemy poprosić o wskazanie,
+      czyjego konta to dotyczy, albo przekazać Twoją prośbę użytkownikowi.
+    </p>
+
+    <h2>8. Jak długo przechowujemy dane</h2>
     <ul>
       <li><strong>Dane na telefonie</strong>: do czasu ich usunięcia w Aplikacji, usunięcia konta albo odinstalowania Aplikacji.</li>
-      <li><strong>Dane w chmurze</strong>: do czasu usunięcia konta. Usunięcie konta kasuje dane pupili, zdjęcia, zaproszenia i udostępnienia z naszej chmury od razu; z kopii zapasowych Google znikają w cyklu ich rotacji.</li>
+      <li><strong>Kopie tygodniowe na telefonie</strong>: Aplikacja trzyma 4 ostatnie kopie i starsze usuwa sama. Znikają też po odinstalowaniu Aplikacji; kopie w kopii zapasowej Google lub iCloud podlegają zasadom tych usług.</li>
+      <li><strong>Dane w chmurze</strong>: do czasu usunięcia konta. Usunięcie konta kasuje dane pupili, zdjęcia, załączniki, zaproszenia, udostępnienia i historię dostępów z naszej chmury od razu; z kopii zapasowych Google znikają w cyklu ich rotacji.</li>
+      <li><strong>Zdjęcia i załączniki usuniętego wpisu</strong>: gdy usuniesz wpis, jego pliki usuwamy z chmury i z telefonu, gdy minie czas na „Cofnij”. Brak internetu w tej chwili może to opóźnić.</li>
+      <li><strong>Historia dostępów</strong>: 12 miesięcy od zdarzenia, a wcześniej, jeśli usuniesz konto.</li>
       <li><strong>Statystyki użytkowania</strong>: nie dłużej niż 14 miesięcy.</li>
       <li><strong>Raporty awarii</strong>: do 90 dni.</li>
-      <li><strong>Dane zakupów</strong> w RevenueCat: do czasu usunięcia konta, a na Twoje żądanie usuwamy je wcześniej. Historię transakcji przechowują też Google i Apple według swoich zasad. Dane potrzebne do rozliczeń podatkowych przechowujemy przez okres wymagany przepisami.</li>
-      <li><strong>Korespondencja</strong>: do 3 lat od zakończenia sprawy, ze względu na możliwe roszczenia.</li>
+      <li><strong>Dane zakupów w RevenueCat</strong> (identyfikator, historia i status zakupów): gdy masz konto, przechowujemy je, dopóki go nie usuniesz. Po usunięciu konta usuwamy je w RevenueCat w ciągu 30 dni, a na Twoje żądanie wcześniej. Bez konta RevenueCat zna Cię tylko po losowym identyfikatorze zapisanym na telefonie i nie wiemy, czyj on jest. Takie dane usuniemy na Twoje żądanie: napisz do nas i podaj numer zamówienia z potwierdzenia zakupu z Google Play albo App Store, po którym je znajdziemy. Jeśli niczego nie kupiłeś/aś, zapis zawiera tylko ten identyfikator i nie mamy jak powiązać go z Tobą. Gdy później założysz konto, zapis łączy się z kontem i obowiązują zasady dla konta. Historię transakcji przechowują też Google i Apple według swoich zasad. Dane potrzebne do rozliczeń podatkowych przechowujemy przez okres wymagany przepisami.</li>
+      <li><strong>Korespondencja</strong>, w tym zgłoszenia treści: do 3 lat od zakończenia sprawy, ze względu na możliwe roszczenia.</li>
     </ul>
 
-    <h2>8. Twoje prawa</h2>
+    <h2>9. Twoje prawa</h2>
     <ul>
       <li><strong>Dostęp do danych i ich kopia</strong>: Więcej → Kopia zapasowa → Eksportuj moje dane albo e-mail do nas.</li>
       <li><strong>Sprostowanie</strong>: edytujesz dowolny wpis w Aplikacji.</li>
-      <li><strong>Usunięcie</strong>: Więcej → Usuń konto, albo przez <a href="account-deletion.html">stronę usuwania konta</a>.</li>
-      <li><strong>Ograniczenie przetwarzania.</strong></li>
+      <li><strong>Usunięcie</strong>: Więcej → Konto → Usuń konto (ekran Konto otwiera karta konta na górze zakładki Więcej), albo przez <a href="account-deletion.html">stronę usuwania konta</a>.</li>
+      <li><strong>Ograniczenie przetwarzania</strong>: napisz do nas.</li>
       <li><strong>Przenoszenie danych</strong>: eksport w formacie JSON.</li>
-      <li><strong>Sprzeciw</strong> wobec przetwarzania opartego na naszym uzasadnionym interesie (np. raporty awarii), z przyczyn związanych z Twoją szczególną sytuacją.</li>
-      <li><strong>Wycofanie zgody</strong> na statystyki i reklamy spersonalizowane: w Ustawieniach Aplikacji, w każdej chwili.</li>
+      <li><strong>Sprzeciw</strong> wobec przetwarzania opartego na naszym uzasadnionym interesie (np. raporty awarii, reklamy ograniczone, weryfikacja aplikacji, historia dostępów), z przyczyn związanych z Twoją szczególną sytuacją.</li>
+      <li><strong>Wycofanie zgody</strong> na statystyki i reklamy oraz <strong>wyłączenie raportów awarii</strong>: w Więcej → Prywatność i zasady, w każdej chwili.</li>
       <li><strong>Skarga do organu nadzorczego</strong>: Prezes Urzędu Ochrony Danych Osobowych, ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl" target="_blank" rel="noopener">uodo.gov.pl</a>.</li>
     </ul>
     <p>
@@ -196,26 +249,29 @@
       konta, np. odpowiedzią z adresu, na który jest zarejestrowane.
     </p>
 
-    <h2>9. Mieszkańcy Kalifornii (CCPA)</h2>
+    <h2>10. Mieszkańcy Kalifornii (CCPA)</h2>
     <p>
       Masz prawo wiedzieć, jakie dane o Tobie zebraliśmy, żądać ich usunięcia i nie być
       dyskryminowanym/ą za korzystanie z tych praw. Nie sprzedajemy danych osobowych.
       Wnioski wysyłaj na <a href="mailto:apkalapka.support@gmail.com">apkalapka.support@gmail.com</a>.
     </p>
 
-    <h2>10. Dzieci</h2>
+    <h2>11. Wiek</h2>
     <p>
-      Aplikacja nie jest przeznaczona dla dzieci poniżej 13 lat. Osoby poniżej 16 lat mogą
-      korzystać z niej tylko za zgodą rodzica lub opiekuna prawnego. Jeśli uważasz, że
-      dziecko przekazało nam dane bez takiej zgody, napisz do nas, a usuniemy je.
+      Aplikacja nie jest przeznaczona dla dzieci poniżej 13 lat. Jeśli masz od 13 do 15 lat,
+      nie wyrażaj zgód na statystyki i reklamy: w Polsce zgodę samodzielnie
+      wyraża osoba, która ukończyła 16 lat, a za osobę młodszą rodzic lub opiekun prawny.
+      Bez tych zgód Aplikacja działa tak samo. Konto i synchronizacja nie wymagają zgody, bo
+      opierają się na umowie. Jeśli uważasz, że z Aplikacji korzysta dziecko poniżej 13 lat,
+      napisz do nas: usuniemy jego konto i dane.
     </p>
 
-    <h2>11. Bezpieczeństwo</h2>
+    <h2>12. Bezpieczeństwo</h2>
     <p>
       Stosujemy szyfrowanie bazy danych na telefonie (AES-256), szyfrowanie połączeń (TLS),
-      reguły dostępu w chmurze ograniczające odczyt do właściciela i osób, którym udostępnił
-      pupila, oraz weryfikację aplikacji (App Check). Żadna metoda nie daje jednak stuprocentowej
-      pewności.
+      reguły dostępu w chmurze, które ograniczają odczyt danych do właściciela i osób, którym
+      udostępnił pupila (o adresach plików: sekcja 4), oraz weryfikację aplikacji (App Check).
+      Żadna metoda nie daje jednak stuprocentowej pewności.
     </p>
     <p>
       <strong>Naruszenie ochrony danych</strong>: jeśli dojdzie do naruszenia, które może
@@ -224,14 +280,14 @@
       Ciebie (art. 33 i 34 RODO).
     </p>
 
-    <h2>12. Zmiany polityki</h2>
+    <h2>13. Zmiany polityki</h2>
     <p>
       Gdy zmieni się sposób przetwarzania danych, zaktualizujemy tę stronę i datę na górze.
-      O istotnych zmianach poinformujemy w Aplikacji z wyprzedzeniem. Jeśli zmiana wymaga
-      Twojej zgody, poprosimy o nią osobno.
+      O istotnych zmianach poinformujemy w Aplikacji. Jeśli zmiana wymaga Twojej zgody,
+      poprosimy o nią osobno.
     </p>
 
-    <h2>13. Kontakt</h2>
+    <h2>14. Kontakt</h2>
     <p>
       Mateusz Sobstyl IT Solution<br />
       ul. Dożynkowa 38B/35, 20-223 Lublin<br />
